@@ -558,3 +558,4 @@ body:has(dialog[open]) { overflow: hidden; }
   .bell-row .bell-btn { width: 100%; }
   .tab { flex: 1; padding: 10px 8px; }
 }
+.log + .log { margin-top: 24px; }
