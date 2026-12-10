@@ -18,6 +18,8 @@ window.SITE = {
   // --- Powiadomienia (dzwonki) ---
   // App ID z panelu onesignal.com. Puste = dzwonki pokazują informację "wkrótce".
   oneSignalAppId: "281914c1-b576-49c2-8cf3-dad009f14173",
+  // Identyfikator Safari z panelu OneSignal (kod z kroku "Add code to site", pole safari_web_id). Potrzebny do powiadomień w Safari na Macu.
+  oneSignalSafariId: "web.onesignal.auto.57017041-c410-4b69-86f6-455278042f0c",
 
   // --- Zgłaszanie błędów (Risen Together) ---
   // Adres, na który trafiają zgłoszenia, gdy nie ma klucza formularza (otwiera się wtedy program pocztowy).

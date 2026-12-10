@@ -156,10 +156,12 @@
 
     window.OneSignalDeferred.push(async function (OneSignal) {
       try {
-        await OneSignal.init({
+        var initOpts = {
           appId: cfg.oneSignalAppId,
           allowLocalhostAsSecureOrigin: location.hostname === 'localhost' || location.hostname === '127.0.0.1'
-        });
+        };
+        if (cfg.oneSignalSafariId) initOpts.safari_web_id = cfg.oneSignalSafariId;
+        await OneSignal.init(initOpts);
         OS = OneSignal;
         // jesli zgode cofnieto w ustawieniach przegladarki albo urzadzenie sie wypisalo, wylaczamy przelaczniki
         if (OS.Notifications.permission !== true || OS.User.PushSubscription.optedIn !== true) {
