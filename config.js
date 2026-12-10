@@ -15,6 +15,12 @@ window.SITE = {
   twitchChannel: "czeusha",
   kickChannel: "czeusha",
 
+  // --- Pobieranie launchera Risen Together ---
+  // Link do pliku launchera z GitHub Releases. Puste = przycisk "Pobierz" jest wygaszony ("wkrótce").
+  // Stały link do najnowszej wersji pliku: https://github.com/TWOJ-LOGIN/NAZWA-REPOZYTORIUM/releases/latest/download/NAZWA-PLIKU.exe
+  // Albo strona z wydaniami: https://github.com/TWOJ-LOGIN/NAZWA-REPOZYTORIUM/releases/latest
+  launcherUrl: "https://github.com/Czeusha/czeusha.github.io/releases/latest/download/RisenTogetherLauncher.exe",
+
   // --- Powiadomienia (dzwonki) ---
   // App ID z panelu onesignal.com. Puste = dzwonki pokazują informację "wkrótce".
   oneSignalAppId: "281914c1-b576-49c2-8cf3-dad009f14173",

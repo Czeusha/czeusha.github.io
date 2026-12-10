@@ -41,6 +41,30 @@
     if (a) e.preventDefault();
   });
 
+  /* ---------- 1b) Przycisk pobierania launchera ---------- */
+  function wireDownload() {
+    $$('[data-dl]').forEach(function (el) {
+      if (cfg.launcherUrl) {
+        el.setAttribute('href', cfg.launcherUrl);
+        el.setAttribute('rel', 'noopener');
+        el.classList.remove('disabled');
+        el.removeAttribute('aria-disabled');
+        el.removeAttribute('title');
+        el.removeAttribute('data-i18n');
+        el.textContent = t('r_dl_ok', 'Pobierz launcher');
+      } else {
+        el.classList.add('disabled');
+        el.setAttribute('aria-disabled', 'true');
+      }
+    });
+  }
+  wireDownload();
+  document.addEventListener('langchange', wireDownload);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-dl].disabled');
+    if (a) e.preventDefault();
+  });
+
   /* ---------- 2) Zakładki streamu (Twitch / Kick / YouTube) ---------- */
   var tabs = $$('.tab');
   if (tabs.length) {
