@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "date": "2026-12-10",
+      "pl": {"title": "Nowy launcher", "text": "Ekran główny i ustawienia mają wspólną ilustrację drużyny. Launcher obsługuje język polski i angielski."},
+      "en": {"title": "New launcher", "text": "The home screen and settings share the same party artwork. The launcher supports Polish and English."}
+    },
+    {
+      "date": "2026-12-10",
+      "pl": {"title": "Osobisty łup ze skrzyń", "text": "Każdy gracz znajduje własny łup. Przedmioty włożone do skrzyni trafiają do wspólnego depozytu."},
+      "en": {"title": "Personal chest loot", "text": "Each player finds their own loot. Items placed in a chest go into shared storage."}
+    },
+    {
+      "date": "2026-12-10",
+      "pl": {"title": "Wspólny czas po śnie", "text": "Host i klient mogą wybrać porę pobudki. Gra synchronizuje nową godzinę u obu graczy."},
+      "en": {"title": "Shared time after sleep", "text": "The host or guest can choose a wake-up time. The game syncs the new time for both players."}
+    },
+    {
+      "date": "2026-12-05",
+      "pl": {"title": "Teleportacja drużynowa", "text": "Z kamienia można wybrać odkryte miejsce i przenieść się samemu albo z towarzyszami."},
+      "en": {"title": "Party teleportation", "text": "Use the stone to pick a discovered destination and travel alone or with your companions."}
+    },
+    {
+      "date": "2026-12-05",
+      "pl": {"title": "Napisy w języku gracza", "text": "Napisy zdalnych rozmów i nazwy zadań są odczytywane w języku ustawionym w lokalnej grze."},
+      "en": {"title": "Subtitles in your language", "text": "Remote dialogue and quest titles use the language set in your own game."}
+    },
+    {
+      "date": "2026-12-05",
+      "pl": {"title": "Czytelniejszy pasek efektów", "text": "Pasek lewitacji i innych efektów korzystających z tego wskaźnika jest wyśrodkowany pod hotbarem."},
+      "en": {"title": "Clearer effect bar", "text": "The levitation meter and other effects using the same indicator sit centered below the hotbar."}
+    },
+    {
+      "date": "2026-11-29",
+      "pl": {"title": "Dodatkowy rząd hotbara", "text": "Drugi rząd daje więcej miejsca na przypisania przedmiotów i zaklęć."},
+      "en": {"title": "Extra hotbar row", "text": "A second hotbar row gives you more room to assign items and spells."}
+    }
+  ]
+}
