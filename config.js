@@ -17,7 +17,7 @@ window.SITE = {
 
   // --- Powiadomienia (dzwonki) ---
   // App ID z panelu onesignal.com. Puste = dzwonki pokazują informację "wkrótce".
-  oneSignalAppId: "",
+  oneSignalAppId: "281914c1-b576-49c2-8cf3-dad009f14173",
 
   // --- Zgłaszanie błędów (Risen Together) ---
   // Adres, na który trafiają zgłoszenia, gdy nie ma klucza formularza (otwiera się wtedy program pocztowy).
