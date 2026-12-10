@@ -1,0 +1,29 @@
+{
+  "game": "Risen PC x64 Rev. 2045",
+  "native_files": {
+    "bin/Engine.dll": "89ff6dcc07053e876948b02faa3a098fc66b9443d7e0c7e5525ecaa7a7b07c76",
+    "bin/Game.dll": "63d7c9a6df9dc69d9fe3f768dff840adcf8f402d32cd20326b647abf9e239fd3",
+    "bin/Risen.exe": "a0c0e1a69c711d41971696506c80243fc29799b8570b642789e6be0f50122f89",
+    "bin/Script.dll": "40b5a9334d136b2e87231afefce211838c5dfe7d063f0edc55834bb6ef5a4549",
+    "bin/scripts/Script_Game.dll": "f38f333910b7f171f8eb9a99936b5386c78dd758c3283e93a2b6a3f32e1d2383"
+  },
+  "packages": {
+    "coop": {
+      "asset": "risen-together-0.2-local.1-coop.zip",
+      "file": {
+        "path": "bin/scripts/Script_RisenCoop.dll",
+        "sha256": "60e392bb63352cb000a1d9e5148b45532422ee905b009a246973280aeb243311",
+        "size": 3650048
+      },
+      "sha256": "73f9ee36f8c391917b6d6218db56a4f8e5929a3f11c8864ebde79748f54f3cd6",
+      "size": 2847644
+    }
+  },
+  "profiles": {
+    "risen-plus": [
+      "coop"
+    ]
+  },
+  "schema": 1,
+  "version": "0.2-local.1"
+}
